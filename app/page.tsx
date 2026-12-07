@@ -95,7 +95,7 @@ const steps = [
 const flavors = [
   { name: "經典原味", en: "Classic", field: "bg-[#d9a65c]", text: "text-[#201405]", note: "茶感厚實，酸甜平衡，康普茶的入門首選。", tags: ["低糖", "純素"] },
   { name: "蝶豆花檸檬", en: "Butterfly Pea Lemon", field: "bg-[#52658a]", text: "text-parchment", note: "夢幻漸層藍紫色，檸檬酸香提亮整體風味。", tags: ["低糖", "無咖啡因"] },
-  { name: "桂花蜂蜜", en: "Osmanthus Honey", field: "bg-[#8a749f]", text: "text-parchment", note: "花香細緻優雅，蜂蜜尾韻溫潤回甘。", tags: ["舒壓香氣", "溫潤"] },
+  { name: "桂花蜂蜜", en: "Osmanthus Honey", field: "bg-[#8a749f]", text: "text-parchment", note: "桂花清甜幽香，蜂蜜尾韻溫潤回甘。", tags: ["桂花清香", "溫潤"] },
   { name: "生薑薄荷", en: "Ginger Mint", field: "bg-[#6a8963]", text: "text-parchment", note: "薄荷涼感搭配薑辣微嗆，氣泡感最鮮明。", tags: ["低糖", "純素"] },
   { name: "荔枝玫瑰", en: "Lychee Rose", field: "bg-[#b06878]", text: "text-parchment", note: "荔枝甜香與玫瑰花瓣交織，限定風味。", tags: ["限量", "純素"] },
   { name: "百香芒果", en: "Passionfruit Mango", field: "bg-[#d4873a]", text: "text-[#201405]", note: "熱帶果香奔放，酸甜比例恰到好處。", tags: ["低糖", "純素"] },
@@ -104,7 +104,7 @@ const flavors = [
 const featuredReview = {
   quote: "每天早上喝一瓶，氣泡感很舒服，而且真的不會太甜，已經變成我的生活儀式了。",
   name: "Chloe W.",
-  role: "瑜伽教室老師",           
+  role: "瑜伽教室老師",
 };
 
 const otherReviews = [
