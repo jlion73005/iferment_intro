@@ -108,7 +108,7 @@ const featuredReview = {
 };
 
 const otherReviews = [
-  { quote: "本來對康普茶的酸味有點抗拒，薰衣草蜂蜜口味完全改變我的想法，香氣很優雅。", name: "Ray T.", role: "軟體工程師" },
+  { quote: "本來對康普茶的酸味有點抗拒，桂花蜂蜜口味完全改變我的想法，香氣很優雅。", name: "Ray T.", role: "軟體工程師" },
   { quote: "推薦給想補充益生菌又不想喝太甜飲料的朋友，艾酵的糖度控制做得很細緻。", name: "Mia L.", role: "營養師" },
 ];
 

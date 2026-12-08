@@ -5,7 +5,7 @@ import { useState, type FormEvent } from "react";
 const flavorNames = [
   "經典原味",
   "蝶豆花檸檬",
-  "薰衣草蜂蜜",
+  "桂花蜂蜜",
   "生薑薄荷",
   "荔枝玫瑰",
   "百香芒果",
